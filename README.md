@@ -24,10 +24,12 @@
 - **[CISA](https://drive.google.com/file/d/1C9k2XQT9zPtCAToxJVjlkJDZLDe30Eb3/view?usp=sharing)**
 - **[CCSK](https://www.credly.com/badges/d04b5164-fa82-4acc-af68-02cc6450a8b1/public_url)**
 
-## Tech Platforms | scripting 
+## Tech Platforms
 - **Microsoft Azure Cloud**
 - **Microsoft Sentinel**
+- **AWS Cloud (EC2, IAM, Security Groups)**
 - **Microsoft Defender for Endpoint**
+- **Lynis**
 - **Tenable**
 - **Bash**
 - **KQL**
