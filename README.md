@@ -6,6 +6,11 @@
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/phillip-olusegun/Threat-Hunting-Investigation-Tor-Browser-Usage/tree/main)**
 
 
+
+## GRC Engineering and IT Audit
+
+- **[ITGC Testing and Compliance Automation](https://github.com/phillip-olusegun/-ITGC-Testing-Compliance-Automation)**
+
 ## Vulnerability Management Project
 
 - **[Vulnerability Management Program Implementation](https://github.com/phillip-olusegun/Vulnerability-Management-Program)**
